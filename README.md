@@ -30,3 +30,19 @@ The numpad works, and so do the operators.
 
 ## Next Step
 Adding a specialty 
+
+
+### outrun
+
+## Overview
+A small party game that's based on tag
+
+## Current Status
+work in progress
+
+working:
+- movement
+- obstacle
+## Controls
+WASD for player 1
+and ijkl for player 2.
