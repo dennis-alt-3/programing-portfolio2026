@@ -32,7 +32,8 @@ The numpad works, and so do the operators.
 Adding a specialty 
 
 
-![outrun start screen](<img width="800" height="798" alt="Screenshot 2026-12-16 at 7 55 39 AM" src="https://github.com/user-attachments/assets/6c000c2f-1569-499a-ab7e-0e757da628ba" />)
+![outrun start screen](<img width="800" height="798" alt="Screenshot 2026-12-16 at 7 55 39 AM" src="https://github.com/user-attachments/assets/0fc98d4b-4d14-4c36-818b-1ea636d6d02b" />)
+
 
 ### outrun
 
